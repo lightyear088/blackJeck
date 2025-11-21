@@ -1,0 +1,68 @@
+.blackjack-card {
+    position: absolute;
+    z-index: 5;
+}
+
+.start-button {
+    position: absolute;
+    z-index: 5;
+    left: 400px;
+    top: 200px;
+}
+
+.Action-Button {
+    position: absolute;
+    z-index: 4;
+    font-family: 'Casino3D', sans-serif;
+    font-weight: 400;
+    background-color: rgba(240, 255, 255, 0);
+    border: none;
+
+}
+
+.Score {
+    position: absolute;
+    z-index: 3;
+    font-family: 'Casino3D', sans-serif;
+    font-weight: 400;
+}
+
+
+
+.Result-Container {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+.blackjack-Result {
+    width: auto;
+    height: 90%;
+    object-fit: contain;
+}
+
+.Refresh-button {
+    margin-top: -80px;
+    font-family: 'Casino3D', sans-serif;
+    font-weight: 400;
+    background: #22222200;
+    color: #000000;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.Refresh-button:hover {
+    background: rgba(0, 0, 0, 0.582);
+    color: #ffffff;
+}

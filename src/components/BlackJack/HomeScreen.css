@@ -1,0 +1,113 @@
+.blackjack-wrapper {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background-color: #000;
+}
+
+/* Фото полностью видно */
+.blackjack-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Логотип поверх фонового изображения */
+.blackjack-logo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    z-index: 2;
+    pointer-events: none;
+    /* чтобы не мешал кнопке */
+    animation: floatButton 2s ease-in-out infinite;
+}
+
+@keyframes floatButton {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+        /* кнопка немного поднимается */
+    }
+}
+
+
+/* Контент (кнопка) поверх всего */
+.blackjack-content {
+    position: absolute;
+    top: 70%;
+    /* немного ниже логотипа */
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 3;
+}
+
+/* Кнопка */
+.blackjack-button {
+    background: linear-gradient(90deg, #ff0000, #ff6600);
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    padding: 10px;
+    border-radius: 12px;
+    margin-top: 280px;
+    cursor: pointer;
+    box-shadow:
+        0 0 15px rgba(255, 100, 0, 0.6),
+        0 0 25px rgba(255, 0, 0, 0.4);
+    transition: all 0.3s ease;
+
+    animation: floatButton 2s ease-in-out infinite;
+}
+
+@keyframes floatButton {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+        /* кнопка немного поднимается */
+    }
+}
+
+.blackjack-button:hover {
+    transform: scale(1.1);
+    background: linear-gradient(90deg, #ff6600, #ffcc00);
+    box-shadow:
+        0 0 20px rgba(255, 150, 0, 0.8),
+        0 0 35px rgba(255, 0, 0, 0.6);
+}
+
+.blackjack-background {
+    position: absolute;
+    background-size: 20%;
+    inset: 0;
+    background-image: url("./backgroundPart.png");
+    background-repeat: repeat;
+    z-index: 1;
+}
+
+.blackjack-button:hover {
+    transform: scale(1.1);
+    background: linear-gradient(90deg, #ff6600, #ffcc00);
+    box-shadow:
+        0 0 20px rgba(255, 150, 0, 0.8),
+        0 0 35px rgba(255, 0, 0, 0.6);
+}

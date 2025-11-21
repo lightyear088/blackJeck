@@ -1,0 +1,25 @@
+@font-face {
+  font-family: 'Casino3D';
+  src: url('./fonts/Casino3DLinesMarqueeRegular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Casino3D';
+  src: url('./fonts/Casino3DLinesMarqueeRegular.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  /* убираем скролл окна */
+  font-family: 'Casino3D', sans-serif;
+}
